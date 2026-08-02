@@ -1,0 +1,566 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Pulkit and Priyesha's Friendship Journal ❤️</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@700&family=Patrick+Hand&family=Quicksand:wght@400;600;700&display=swap"
+          rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<div id="app">
+
+    <!-- ===============================
+            COVER PAGE
+    ================================ -->
+
+    <section id="cover" class="page active">
+
+        <div class="paper">
+
+<div class="paperClip">📎</div>
+
+<div class="tapeLeft"></div>
+
+<div class="tapeRight"></div>
+
+            <h1>The Friendship Journal</h1>
+
+            <p>
+                Every page hides
+                a little surprise.
+            </p>
+
+            <button id="startJourney">
+                Open Journal ❤️
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- ===============================
+            WELCOME
+    ================================ -->
+
+    <section id="welcome" class="page">
+
+        <div class="paper">
+
+<div class="paperClip">📎</div>
+
+<div class="tapeLeft"></div>
+
+<div class="tapeRight"></div>
+
+            <h2>Dear Priyesha,</h2>
+
+            <p id="welcomeText">
+
+                This isn't just another vibecode project of mine.
+
+                It's a small gesture
+                to tell you that you are important.
+
+                I hope you like it!
+
+            </p>
+
+            <button class="next"
+                    data-next="contents">
+
+                Continue →
+
+            </button>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- ===============================
+            CONTENTS
+    ================================ -->
+
+    <section id="contents" class="page">
+
+<div class="paper">
+
+<div class="paperClip">📎</div>
+
+<div class="tapeLeft"></div>
+
+<div class="tapeRight"></div>
+            <h2>Contents</h2>
+
+            <button class="chapter"
+                    data-next="museum">
+
+                📸 The Museum
+
+            </button>
+
+            <button class="chapter"
+                    data-next="scratch">
+
+                🎨 Hidden Ink
+
+            </button>
+
+            <button class="chapter"
+                    data-next="vault">
+
+                🔐 Secret Vault
+
+            </button>
+
+            <button class="chapter"
+                    disabled>
+
+                🩺 Friendship Lab 🔒
+
+            </button>
+
+            <button class="chapter"
+                    disabled>
+
+                📜 Friendship Pact 🔒
+
+            </button>
+
+            <button class="chapter"
+                    disabled>
+
+                💌 Final Letter 🔒
+
+            </button>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- ===============================
+            MUSEUM
+    ================================ -->
+
+    <section id="museum" class="page">
+
+    <div class="paper">
+
+        <div class="paperClip">📎</div>
+        <div class="tapeLeft"></div>
+        <div class="tapeRight"></div>
+
+        <h2>📸 The Museum</h2>
+
+        <p>
+            Tap any polaroid to reveal the memory behind it.
+        </p>
+
+        <div class="museum-grid">
+
+            <!-- Memory 1 -->
+            <div class="memory">
+                <div class="front">
+                    <img src="assets/photos/1.jpg" alt="Memory 1">
+                    <span>Guess where?</span>
+                </div>
+
+                <div class="back">
+                    <h3>Correct!</h3>
+                    <p>Our first trip together. The beginning.</p>
+                </div>
+            </div>
+
+            <!-- What you doin? 2 -->
+            <div class="memory">
+                <div class="front">
+                    <img src="assets/photos/2.jpg" alt="Memory 2">
+                    <span>What you doin!</span>
+                </div>
+
+                <div class="back">
+                    <h3>Correct?</h3>
+                    <p>Drawing Pulkit after walking and dancing in the rains!</p>
+                </div>
+            </div>
+
+            <!-- Memory 3 -->
+            <div class="memory">
+                <div class="front">
+                    <img src="assets/photos/3.jpg" alt="Memory 3">
+                    <span>Where?</span>
+                </div>
+
+                <div class="back">
+                    <h3>✨</h3>
+                    <p>Dinner at Parashy Cafe</p>
+                </div>
+            </div>
+
+            <!-- Memory 4 -->
+            <div class="memory">
+                <div class="front">
+                    <img src="assets/photos/4.jpg" alt="Memory 4">
+                    <span>What am I doin!!</span>
+                </div>
+
+                <div class="back">
+                    <h3>Bangalore</h3>
+                    <p>You picked all of this... from head to toe!</p>
+                </div>
+            </div>
+
+        </div>
+
+        <button class="next" data-next="scratch">
+            Continue →
+        </button>
+
+    </div>
+
+</section>
+
+
+
+    <!-- ===============================
+            SCRATCH CARD
+    ================================ -->
+
+    <section id="scratch" class="page">
+
+<div class="paper">
+
+<div class="paperClip">📎</div>
+
+<div class="tapeLeft"></div>
+
+<div class="tapeRight"></div>
+<h2>The Hidden Ink</h2>
+
+<p>
+Scratch away the grey layer 👀
+</p>
+
+<div id="scratchContainer">
+
+    <div id="hiddenMessage">
+
+        <h3>🎉 Lucky Enough!</h3>
+
+        <p>
+            Congratulations! You are blessed to have me as your SAGA friend hehe.
+        </p>
+
+    </div>
+
+    <canvas id="scratchCanvas"></canvas>
+
+</div>
+
+<button
+class="next"
+data-next="vault">
+
+Continue →
+
+</button>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- ===============================
+            PASSWORD VAULT
+    ================================ -->
+
+    <section id="vault" class="page">
+
+<div class="paper">
+
+<div class="paperClip">📎</div>
+
+<div class="tapeLeft"></div>
+
+<div class="tapeRight"></div>
+        <h2>🔐 The Secret Vault</h2>
+
+        <p>
+            This page has been sealed.
+            <br><br>
+            Tap the envelope to open it.
+        </p>
+
+        <div id="envelope">
+
+            <div id="envelopeFront">
+
+                ✉️
+
+                <span>TOP SECRET</span>
+
+            </div>
+
+        </div>
+
+        <div id="vaultContent">
+
+            <p>
+
+                Only my SAGA friend
+                should know this.
+
+            </p>
+
+            <div class="hintBox">
+
+                💡 Hint:
+                <br>
+                What's my fav color? hahaha noo
+                <br>
+                The real hint is:
+                <br>
+                What do we call trees in Hindi?
+
+            </div>
+
+            <input
+                type="password"
+                id="password"
+                placeholder="Enter password">
+
+            <button id="unlock">
+
+                Unlock
+
+            </button>
+
+            <p id="passwordStatus"></p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+    <!-- ===============================
+        FRIENDSHIP LAB
+    ================================ -->
+
+    <section id="lab" class="page">
+
+<div class="paper">
+
+<div class="paperClip">📎</div>
+
+<div class="tapeLeft"></div>
+
+<div class="tapeRight"></div>
+        <h2>🩺 Friendship Lab</h2>
+
+        <p>
+            As you already know,
+            our friendship has been tested multiple times
+            and somehow we have always made it work!
+            <br>
+            So lets tell this stupid system that we're
+            ready for each and every test! 
+        </p>
+
+        <div id="scanner">
+
+            <div id="scanBar"></div>
+
+            <div id="scanStatus">
+
+                Ready to Scan
+
+            </div>
+
+        </div>
+
+        <button id="runDiagnosis">
+
+            Start Testing
+
+        </button>
+
+        <div id="diagnosisResult"></div>
+
+        <button
+        class="next"
+        data-next="contract">
+
+            Continue →
+
+        </button>
+
+    </div>
+
+</section>
+
+
+
+    <!-- ===============================
+        CONTRACT
+    ================================ -->
+
+    <section id="contract" class="page">
+
+<div class="paper">
+
+<div class="paperClip">📎</div>
+
+<div class="tapeLeft"></div>
+
+<div class="tapeRight"></div>
+        <h2>📜 Friendship Renewal Contract</h2>
+
+        <p>
+            This contract expires every Friendship Day.
+            Renew it by accepting the promises below.
+        </p>
+
+        <div id="contractPaper">
+
+            <label>
+                <input type="checkbox">
+                I promise to always have a conversation whenever 
+                things are not good
+            </label>
+
+            <label>
+                <input type="checkbox">
+                I promise not to call you my saga always
+            </label>
+
+            <label>
+                <input type="checkbox">
+                I promise to always dance and sing with you
+            </label>
+
+            <label>
+                <input type="checkbox">
+                I promise to never do "tera-mera" and always say
+                "humara"
+            </label>
+
+            <label>
+                <input type="checkbox">
+                I promise our friendship never expires ❤️
+            </label>
+
+            <input
+                id="friendName"
+                placeholder="Type your name here">
+
+            <button id="renew">
+
+                Renew Friendship
+
+            </button>
+
+            <div id="approvedStamp">
+
+                ✅ APPROVED
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+    <!-- ===============================
+            FINAL LETTER
+    ================================ -->
+
+    <section id="letter" class="page">
+
+<div class="paper">
+
+<div class="paperClip">📎</div>
+
+<div class="tapeLeft"></div>
+
+<div class="tapeRight"></div>
+        <h2>Some unsaid things</h2>
+
+        <p>
+
+            Trying to match your girlfriends' efforts
+
+        </p>
+
+        <div id="letterEnvelope">
+
+            ✉️
+
+            <span>
+
+                Tap to Open
+
+            </span>
+
+        </div>
+
+        <div id="letterContent">
+
+            <div id="letterPaper">
+
+                <h3>Dear Priii,</h3>
+
+                <p id="typedLetter"></p>
+
+            </div>
+
+        </div>
+
+        <button id="restart">
+
+            Read Again
+
+        </button>
+
+    </div>
+
+</section>
+
+</div>
+
+<script src="config.js"></script>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
